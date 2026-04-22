@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextTextAi | AI Text Predictor</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="mesh-gradient"></div>
+    
+    <div class="container">
+        <header>
+            <h1 class="glass-text">NextTextAi</h1>
+            <p class="subtitle">AI-Powered Next-Word Prediction</p>
+        </header>
+
+        <main class="glass-card">
+            <div class="input-wrapper">
+                <textarea id="textInput" placeholder="Start typing about flowers..." autofocus></textarea>
+                <div id="predictionOverlay" class="prediction-overlay"></div>
+            </div>
+            
+            <div class="suggestions-container" id="suggestions">
+                <!-- Suggestions will appear here -->
+            </div>
+            
+            <div class="status-bar">
+                <span class="status-dot"></span>
+                <span id="statusText">Model: Word-LSTM v1.0</span>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 NextTextAi Intelligence</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
