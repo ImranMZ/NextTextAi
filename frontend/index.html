@@ -19,20 +19,35 @@
         </header>
 
         <main class="glass-card">
+            <div class="toolbar">
+                <button id="copyBtn" class="tool-btn" title="Copy text (Ctrl+C)">Copy</button>
+                <button id="clearBtn" class="tool-btn" title="Clear text (Ctrl+L)">Clear</button>
+                <label class="theme-toggle">
+                    <input type="checkbox" id="themeToggle">
+                    <span class="theme-slider"></span>
+                </label>
+            </div>
+            
             <div class="input-wrapper">
-                <textarea id="textInput" placeholder="Start typing about flowers..." autofocus></textarea>
+                <textarea id="textInput" placeholder="Start typing..." autofocus></textarea>
                 <div id="predictionOverlay" class="prediction-overlay"></div>
             </div>
             
-            <div class="suggestions-container" id="suggestions">
-                <!-- Suggestions will appear here -->
-            </div>
+            <div class="suggestions-container" id="suggestions"></div>
             
             <div class="status-bar">
-                <span class="status-dot"></span>
                 <span id="statusText">Model: Word-LSTM v1.0</span>
+                <span class="stats">
+                    <span id="wordCount">0 words</span>
+                    <span id="charCount">0 chars</span>
+                </span>
             </div>
         </main>
+
+        <aside class="history-panel">
+            <h3>History</h3>
+            <div id="historyList" class="history-list"></div>
+        </aside>
 
         <footer>
             <p>&copy; 2026 Next Text Predictor AI Intelligence</p>
