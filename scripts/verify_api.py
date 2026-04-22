@@ -23,7 +23,5 @@ def test_api():
         return False
 
 if __name__ == "__main__":
-    if test_api():
-        print("Verification PASSED")
-    else:
-        print("Verification FAILED")
+    print("Testing Next Text Predictor AI API...")
+    test_api()

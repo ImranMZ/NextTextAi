@@ -6,7 +6,7 @@ import os
 from services.predictor import get_predictor
 
 app = FastAPI(
-    title="NextTextAi Text Predictor",
+    title="Next Text Predictor AI",
     description="A machine-learnt text predictor trained on custom datasets",
     version="1.0.0"
 )
@@ -30,7 +30,7 @@ class PredictResponse(BaseModel):
 
 @app.get("/")
 async def root():
-    return {"message": "NextTextAi API is running", "status": "online"}
+    return {"message": "Next Text Predictor AI API is running", "status": "online"}
 
 @app.post("/api/predict", response_model=PredictResponse)
 async def predict(request: PredictRequest):

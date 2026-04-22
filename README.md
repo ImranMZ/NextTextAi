@@ -1,9 +1,9 @@
-# NextTextAi 🚀
+# Next Text Predictor AI 🚀
 
-NextTextAi is a premium, machine-learnt text predictor that provides real-time next-word suggestions. It features a high-performance **PyTorch LSTM backend** and a stunning, **iOS-inspired Glassy UI**.
+**Next Text Predictor AI** is a premium, machine-learnt application that provides real-time next-word suggestions. It features a high-performance **PyTorch LSTM backend** and a stunning, **iOS-inspired Glassy UI**.
 
 ## ✨ Features
-- **Deep Learning Core**: Word-level LSTM model trained on the Penn Treebank (PTB) dataset (133k+ words).
+- **Deep Learning Core**: Word-level LSTM model trained on the professional PTB dataset.
 - **FastAPI Service**: High-speed inference with debounced API calls for low latency.
 - **Glassmorphism Interface**: A stunning "Glassy" UI with mesh gradients and smooth micro-animations.
 - **Real-time Suggestions**: Interactive prediction chips that update instantly as you type.
@@ -43,9 +43,6 @@ NextTextAi is a premium, machine-learnt text predictor that provides real-time n
    cd frontend
    python -m http.server 3000
    ```
-
-## 📸 Demo
-Check the `docs/` folder for screenshots and video demonstrations of the Glassy UI in action.
 
 ## 📄 License
 This project is licensed under the MIT License.
